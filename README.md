@@ -6,6 +6,21 @@
 
 Liste des recommandations lecture/films des invités de ThinkerView (3 livres pour la communauté) avec titre de l'oeuvre et auteur.
 
+###  France: La décision la plus importante de son histoire? Camille Adam et Olivier Berruyer
+> 27 novembre 2026
+>[youtube](https://www.youtube.com/watch?v=phNlZ5oNOiY)
+
+#### Camille Adam
+- EuroTragedy: A Drama in Nine Acts - Ashoka Mody
+- L'invention de l'Europe - Emmanuel Todd
+
+#### Olivier Berruyer
+- Deux heures de lucidité - Noam Chomsky
+- La nature du totalitarisme - Hannah Arendt
+- Totalitarisme et banalité du mal - Hannah Arendt
+- La bomnre - Howard Zinn
+- 1984 - George Orwell
+
 ### Hacker l'habitat, sortir du crédit ? Jonathan Attias et Caroline Perez
 > 20 novembre 2026
 > [youtube](https://www.youtube.com/watch?v=wjdrsXb8CdM)
