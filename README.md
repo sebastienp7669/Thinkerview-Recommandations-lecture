@@ -6,7 +6,15 @@
 
 Liste des recommandations lecture/films des invités de ThinkerView (3 livres pour la communauté) avec titre de l'oeuvre et auteur.
 
-###  France: La décision la plus importante de son histoire? Camille Adam et Olivier Berruyer
+### Sortie de l'Union Européenne ou la mort ? François Asselineau
+> 30 novembre 2026
+> [youtube](https://www.youtube.com/watch?v=dePAn-neqbw)
+
+- La Bible (Le Nouveau Testament)
+- Le Coran
+- La Bhagavad-Gîtâ
+
+### France: La décision la plus importante de son histoire? Camille Adam et Olivier Berruyer
 > 27 novembre 2026
 >[youtube](https://www.youtube.com/watch?v=phNlZ5oNOiY)
 
