@@ -6,6 +6,15 @@
 
 Liste des recommandations lecture/films des invités de ThinkerView (3 livres pour la communauté) avec titre de l'oeuvre et auteur.
 
+### L'argent magique pour eux, les dettes pour nous ? Marc Endeweld
+> 10 décembre 2026
+> [youtube](https://www.youtube.com/watch?v=LCI7oXC8HRM)
+
+- Rapaces - Grace Blakeley
+- Mindfuck - Christopher Wylie
+- Le maître américain - Fabrizio Gatti
+- Diables blancs - James Robert Baker
+
 ### Sortie de l'Union Européenne ou la mort ? François Asselineau
 > 30 novembre 2026
 > [youtube](https://www.youtube.com/watch?v=dePAn-neqbw)
