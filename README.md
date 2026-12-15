@@ -6,6 +6,17 @@
 
 Liste des recommandations lecture/films des invités de ThinkerView (3 livres pour la communauté) avec titre de l'oeuvre et auteur.
 
+###  Retour à la terre ou conquête spatiale ? Gaspard Koenig et Philippe Bihouix
+> 15 décembre 2026
+> [youtube](https://www.youtube.com/watch?v=HDW4IS8mbqk)
+
+#### Philippe Bihouix
+- Samuel Butler - Erehwon
+
+#### Gaspard Koenig
+- Histoires de moine et de robot - Becky Chambers
+- Alexis de Tocqueville - Quinze jours dans le désert
+
 ### L'argent magique pour eux, les dettes pour nous ? Marc Endeweld
 > 10 décembre 2026
 > [youtube](https://www.youtube.com/watch?v=LCI7oXC8HRM)
