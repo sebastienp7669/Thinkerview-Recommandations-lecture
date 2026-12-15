@@ -6,7 +6,19 @@
 
 Liste des recommandations lecture/films des invités de ThinkerView (3 livres pour la communauté) avec titre de l'oeuvre et auteur.
 
-###  Retour à la terre ou conquête spatiale ? Gaspard Koenig et Philippe Bihouix
+### Je vous #%&* dessus ? Edgar-Yves Jr.
+> 15 décembre 2026
+> [youtube](https://www.youtube.com/watch?v=txXcbZMBSRE)
+
+#### Livres
+- Pensées pour moi-même - Marc-Aurèle
+- Les 48 lois du pouvoir - Robert Greene
+
+#### Films
+- La faille - Gregory Hoblit
+- Le prestige - Christopher Nolan
+
+### Retour à la terre ou conquête spatiale ? Gaspard Koenig et Philippe Bihouix
 > 15 décembre 2026
 > [youtube](https://www.youtube.com/watch?v=HDW4IS8mbqk)
 
